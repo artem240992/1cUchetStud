@@ -1,3 +1,6 @@
+-------📌 Merge branch 'main' of https://github.com/artem240992/1cUchetStud _AUTHOR: a.zhuravel 📌------- 
+
+---
 -------📌 Update 1cv8ddb.1CD _AUTHOR: a.zhuravel 📌------- 
 
 ---
