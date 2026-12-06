@@ -3,12 +3,6 @@
 Увеличена длина логина и создан документ для перевода студента между группами
 
 ---
--------📌 Merge branch 'main' of https://github.com/artem240992/1cUchetStud _AUTHOR: a.zhuravel 📌------- 
-
----
--------📌 Update 1cv8ddb.1CD _AUTHOR: a.zhuravel 📌------- 
-
----
 -------📌 2.4 _AUTHOR: a.zhuravel 📌------- 
 
 Добавлена возможность выставлять оценки за ДЗ
