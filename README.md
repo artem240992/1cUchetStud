@@ -1,3 +1,8 @@
+-------📌 2.9 _AUTHOR: a.zhuravel 📌------- 
+
+Увеличена длина логина и создан документ для перевода студента между группами
+
+---
 -------📌 Merge branch 'main' of https://github.com/artem240992/1cUchetStud _AUTHOR: a.zhuravel 📌------- 
 
 ---
